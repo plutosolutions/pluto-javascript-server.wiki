@@ -23,3 +23,4 @@ We are living in Chiang Mai, a creative city of Northern Thailand.
 * Website http://www.plutosols.com
 * Facebook: https://www.facebook.com/plutosols
 * Email: contact@plutosols.com
+* LinkedIn: www.linkedin.com/in/kajornjit
