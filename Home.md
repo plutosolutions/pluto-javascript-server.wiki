@@ -17,5 +17,6 @@ Pluto Solutions provide a full time work of **offshore development** and **remot
 We are living in Chiang Mai, a creative city of Northern Thailand.
 
 # Contact
-Feel free to contact us at http://www.plutosols.com
-Facebook: https://www.facebook.com/plutosols
+* Website http://www.plutosols.com
+* Facebook: https://www.facebook.com/plutosols
+* Email: contact@plutosols.com
