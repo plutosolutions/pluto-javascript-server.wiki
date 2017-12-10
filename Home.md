@@ -10,3 +10,12 @@ Welcome to the pluto-dev-server wiki! Pluto Dev Server is an open source project
 6. style-loader
 7. webpack
 8. webpack-dev-serve
+
+# About
+Pluto Solutions provide a full time work of **offshore development** and **remote work** for full stack development, front-end development, back-end development, QA, and automation testing. 
+
+We are living in Chiang Mai, a creative city of Northern Thailand.
+
+# Contact
+Feel free to contact us at http://www.plutosols.com
+Facebook: https://www.facebook.com/plutosols
