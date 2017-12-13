@@ -2,7 +2,7 @@
 **Pluto Dev Server** is an open source project using node.js, webpack to initial readiness development server for the incoming projects such as React project, Angular JS project, etc. It will help developers especially front-end developers to faster start the node.js projects by reducing setup time at commencement.
 
 ## Content
-1. [Necessary dependencies in Pluto Dev Server]()
+1. [Dependencies & Procedure](https://github.com/plutosolutions/pluto-dev-server/wiki/Dependencies-&-Procedure)
 2. [Video show on how to use it](https://www.youtube.com/watch?v=396ppJeUodE)
 
 ## About
