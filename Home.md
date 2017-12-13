@@ -3,7 +3,7 @@
 
 ## Content
 1. [Installation](https://github.com/plutosolutions/pluto-dev-server/wiki/Installation)
-2. [Video show on how to use it](https://www.youtube.com/watch?v=396ppJeUodE)
+2. [Introduction Video](https://www.youtube.com/watch?v=396ppJeUodE)
 
 ## About
 Pluto Solutions provide a full time work of **offshore development** and **remote work** for full stack development, front-end development, back-end development, QA, and automation testing. 
