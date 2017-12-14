@@ -16,7 +16,7 @@
 8. webpack-dev-serve
 
 ## Tags
-node.js,webpack,css-loader,extract-text-webpack-plugin,html-webpack-plugin,node-sass,sass-loader,style-loader,webpack,webpack-dev-serve
+webpack,css-loader,extract-text-webpack-plugin,html-webpack-plugin,node-sass,sass-loader,style-loader,webpack,webpack-dev-serve
 
 ## Visual Studio Code Screenshot
 ![Visual Studio](https://github.com/plutosolutions/pluto-react-server/blob/master/images/visual-studio.JPG)
