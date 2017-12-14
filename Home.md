@@ -1,8 +1,5 @@
 ## Pluto Dev Server 
-Pluto Dev Server is a **Readiness Modern JavaScript Dev Server**. It is an open source project using webpack to initial readiness development environment for incoming modern JavaScript projects such as React project, Angular JS project, etc. It will help us to faster start the projects and reducing setup 
-time at commencement for modern JavaScript development.
-
-It consist of 8 dependencies important to starting our development project; there are css-loader, extract-text-webpack-plugin, html-webpack-plugin, node-sass, sass-loader, style-loader, webpack, webpack-dev-serve.
+Pluto Dev Server is a **Readiness Modern JavaScript Dev Server**. It is an open source project using webpack to initial readiness development environment for incoming modern JavaScript projects such as React project, Angular JS project, etc. It will help us to faster start the projects and reducing setup time at commencement for modern JavaScript development.
 
 ## Content
 1. [Installation](https://github.com/plutosolutions/pluto-dev-server/wiki/Installation)
