@@ -3,7 +3,7 @@ Pluto Dev Server is a **Readiness Modern JavaScript Dev Server**. It is an open 
 
 ## Content
 1. [Installation](https://github.com/plutosolutions/pluto-dev-server/wiki/Installation)
-2. [Introduction Video](https://www.youtube.com/watch?v=396ppJeUodE)
+2. [Introduction Video](https://www.youtube.com/watch?v=396ppJeUodE&list=PL2kpAKrPYH0TQTy7imPRUBql0M9Ty3Zi1)
 3. [Video to write some JavaScript by using plutosols-greeting](https://youtu.be/T9m8fnqdpkk)
 
 ## About
