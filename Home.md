@@ -4,6 +4,7 @@ Pluto Dev Server is a **Readiness Modern JavaScript Dev Server**. It is an open 
 ## Content
 1. [Installation](https://github.com/plutosolutions/pluto-dev-server/wiki/Installation)
 2. [Introduction Video](https://www.youtube.com/watch?v=396ppJeUodE)
+3. [Video to write some JavaScript by using plutosols-greeting](https://youtu.be/T9m8fnqdpkk)
 
 ## About
 We are living in Chiang Mai of Northern Thailand and working about Remote work, full stack development, offshore development, website development, ASP.NET MVC, ASP.NET Core, C#.NET, Angular, React, webpack, modern JavaScript. Feel free to contact us. 
