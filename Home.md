@@ -1,5 +1,5 @@
-## Pluto JavaScript Server 
-Pluto JavaScript Server is a **Readiness Modern JavaScript Dev Server**. It is an open source project using webpack to initial readiness development environment for incoming modern JavaScript projects such as React project, Angular JS project, etc. It will help us to faster start the projects and reducing setup time at commencement for modern JavaScript development.
+## JavaScript Development Server 
+Pluto JavaScript Development Server is a readiness development server and environment for a modern JavaScript development. It is an open source project using webpack, babel and necessary dependencies to initial readiness environment for incoming projects of a modern JavaScript development ES5 and ES6.
 
 ## Content
 1. [Installation](https://github.com/plutosolutions/pluto-dev-server/wiki/Installation)
