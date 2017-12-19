@@ -1,3 +1,12 @@
+[Home](https://goo.gl/D3hyXJ) | 
+[Projects](https://goo.gl/zj69QM) | 
+[Services](https://goo.gl/EY1eSK) |
+[About](https://goo.gl/N7nCzh) | 
+[Contact](https://goo.gl/ePNU5R) | 
+[Facebook](https://goo.gl/AqL5ty) | 
+[Twitter](https://goo.gl/h8iyRJ) | 
+[Website](https://goo.gl/qqwh6k) | 
+
 ## JavaScript Development Server 
 Pluto JavaScript Development Server is a readiness development server and environment for a modern JavaScript development. It uses webpack, babel and necessary dependencies to initial readiness environment for incoming projects of a modern JavaScript development ES5 and ES6.
 
